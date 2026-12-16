@@ -1,0 +1,26 @@
+# Build outputs & local runtime state
+native/build/
+native/dist/
+native/design/
+DOTKAXE-native.zip
+*.zip
+*.exe
+*.pdb
+*.obj
+*.lib
+*.log
+
+# Local secrets, settings, cache & user profiles
+settings.json
+cache/
+profiles/
+error.log
+
+# Third-party research clones & raw dumps
+research/
+
+# IDE / OS
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db

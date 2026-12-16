@@ -1,0 +1,7 @@
+/build/
+/dist/
+settings.json
+settings.json.tmp
+gamestate_integration_dotkaxe.cfg
+error.log
+/cache/

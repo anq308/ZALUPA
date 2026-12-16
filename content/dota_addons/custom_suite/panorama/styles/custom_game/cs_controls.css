@@ -1,0 +1,246 @@
+/* content/dota_addons/custom_suite/panorama/styles/custom_game/cs_controls.css */
+/* Module headers, schema control rows, sliders, dropdowns, hotkeys and profiles panel. */
+
+.CsModuleHeader {
+	width: 100%;
+	padding-bottom: 12px;
+	margin-bottom: 12px;
+	border-bottom: 1px solid #25334a;
+	flow-children: right;
+}
+
+.CsModuleHeaderInfo {
+	width: fill-parent-flow(1.0);
+	flow-children: down;
+}
+
+.CsModuleTitleRow {
+	flow-children: right;
+}
+
+.CsModuleTitle {
+	color: #f2f6ff;
+	font-size: 19px;
+	font-weight: bold;
+}
+
+.CsModuleVersion {
+	color: #79a7eb;
+	font-size: 12px;
+	vertical-align: bottom;
+	margin-left: 8px;
+	margin-bottom: 2px;
+}
+
+.CsModuleDesc {
+	color: #8ba0bf;
+	font-size: 13px;
+	margin-top: 4px;
+	white-space: normal;
+}
+
+.CsControlsList {
+	width: 100%;
+	height: fill-parent-flow(1.0);
+	flow-children: down;
+	overflow: squish scroll;
+	padding-right: 6px;
+}
+
+/* Schema Control Rows */
+.CsControlRow {
+	width: 100%;
+	background-color: #141b29cc;
+	border: 1px solid #222f45;
+	border-radius: 4px;
+	padding: 10px 14px;
+	margin-bottom: 8px;
+	flow-children: right;
+}
+
+.CsControlRowColumn {
+	flow-children: down;
+}
+
+.CsControlTopLine {
+	width: 100%;
+	flow-children: right;
+}
+
+.CsControlInfo {
+	width: fill-parent-flow(1.0);
+	vertical-align: center;
+	flow-children: down;
+	margin-right: 12px;
+}
+
+.CsControlLabel {
+	color: #e4ecfa;
+	font-size: 14px;
+	font-weight: semi-bold;
+}
+
+.CsControlDesc {
+	color: #7c90b0;
+	font-size: 12px;
+	margin-top: 2px;
+	white-space: normal;
+}
+
+.CsControlValue {
+	color: #7eb8ff;
+	font-size: 14px;
+	font-weight: bold;
+	vertical-align: center;
+	min-width: 64px;
+	text-align: right;
+}
+
+.CsToggleButton {
+	vertical-align: center;
+}
+
+.CsSliderWrap {
+	width: 100%;
+	margin-top: 8px;
+	flow-children: right;
+}
+
+.CsSliderBound {
+	color: #6a7e9e;
+	font-size: 11px;
+	vertical-align: center;
+	min-width: 38px;
+}
+
+.CsSlider {
+	width: fill-parent-flow(1.0);
+	margin: 0px 8px;
+	vertical-align: center;
+}
+
+.CsDropDown {
+	width: 190px;
+	height: 32px;
+	background-color: #1a2335ff;
+	border: 1px solid #354a6b;
+	border-radius: 3px;
+	vertical-align: center;
+}
+
+.CsHotkeyControls {
+	vertical-align: center;
+	flow-children: right;
+}
+
+.CsHotkeyDropDown {
+	width: 146px;
+}
+
+.CsIconBtn {
+	width: 32px;
+	height: 32px;
+	margin-left: 6px;
+	background-color: #242e42ff;
+	border: 1px solid #3a4c6e;
+	border-radius: 3px;
+	vertical-align: center;
+}
+
+.CsIconBtn:hover {
+	background-color: #5e242dff;
+	border: 1px solid #c94b5a;
+}
+
+.CsIconBtnLabel {
+	horizontal-align: center;
+	vertical-align: center;
+	color: #dce6f7;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+/* Action Buttons & Profile Panel */
+.CsActionBtn {
+	height: 34px;
+	padding: 0px 14px;
+	border-radius: 4px;
+	margin-right: 8px;
+	vertical-align: center;
+	transition-property: background-color, border;
+	transition-duration: 0.1s;
+}
+
+.CsActionBtnPrimary {
+	background-color: #1f4f8fff;
+	border: 1px solid #4c8de6;
+}
+
+.CsActionBtnPrimary:hover {
+	background-color: #2b66b5ff;
+}
+
+.CsActionBtnSuccess {
+	background-color: #1a5c41ff;
+	border: 1px solid #35ab7a;
+}
+
+.CsActionBtnSuccess:hover {
+	background-color: #237855ff;
+}
+
+.CsActionBtnMuted {
+	background-color: #1e283bff;
+	border: 1px solid #3a4d6e;
+}
+
+.CsActionBtnMuted:hover {
+	background-color: #283650ff;
+}
+
+.CsActionBtnDanger {
+	background-color: #5c1f27ff;
+	border: 1px solid #ba3f4f;
+}
+
+.CsActionBtnDanger:hover {
+	background-color: #7a2934ff;
+}
+
+.CsActionBtnLabel {
+	horizontal-align: center;
+	vertical-align: center;
+	color: #eef4ff;
+	font-size: 13px;
+	font-weight: semi-bold;
+}
+
+.CsProfileBody {
+	width: 100%;
+	height: fill-parent-flow(1.0);
+	flow-children: down;
+}
+
+.CsProfileBtnRow {
+	width: 100%;
+	flow-children: right;
+	margin-bottom: 12px;
+}
+
+.CsFieldHint {
+	color: #8ba0bf;
+	font-size: 12px;
+	margin-bottom: 6px;
+}
+
+.CsProfileTextEntry {
+	width: 100%;
+	height: fill-parent-flow(1.0);
+	background-color: #0b0f17ff;
+	border: 1px solid #2c3e59;
+	border-radius: 4px;
+	padding: 10px;
+	color: #c8dcf7;
+	font-size: 13px;
+	white-space: normal;
+}

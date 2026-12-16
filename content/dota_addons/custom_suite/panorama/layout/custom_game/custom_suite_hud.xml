@@ -1,0 +1,187 @@
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.css" />
+		<include src="file://{resources}/styles/custom_game/cs_layout.css" />
+		<include src="file://{resources}/styles/custom_game/cs_controls.css" />
+	</styles>
+
+	<scripts>
+		<include src="file://{resources}/scripts/custom_game/core/client_infra.js" />
+		<include src="file://{resources}/scripts/custom_game/core/client_core.js" />
+		<include src="file://{resources}/scripts/custom_game/core/hotkey_manager.js" />
+		<include src="file://{resources}/scripts/custom_game/core/menu_controls.js" />
+		<include src="file://{resources}/scripts/custom_game/core/menu_controller.js" />
+		<include src="file://{resources}/scripts/custom_game/modules/camera_control.js" />
+	</scripts>
+
+	<snippets>
+		<snippet name="SnippetNavTab">
+			<Button class="CsNavTab">
+				<Panel class="CsNavTabAccent" />
+				<Panel class="CsNavTabBody">
+					<Label id="TabTitle" class="CsNavTabTitle" text="" />
+					<Label id="TabMeta" class="CsNavTabMeta" text="" />
+				</Panel>
+				<Panel id="TabStateDot" class="CsNavStateDot" />
+			</Button>
+		</snippet>
+
+		<snippet name="SnippetControlToggle">
+			<Panel class="CsControlRow">
+				<Panel class="CsControlInfo">
+					<Label id="ControlLabel" class="CsControlLabel" text="" />
+					<Label id="ControlDesc" class="CsControlDesc" text="" />
+				</Panel>
+				<ToggleButton id="ControlToggle" class="CsToggleButton" />
+			</Panel>
+		</snippet>
+
+		<snippet name="SnippetControlSlider">
+			<Panel class="CsControlRow CsControlRowColumn">
+				<Panel class="CsControlTopLine">
+					<Panel class="CsControlInfo">
+						<Label id="ControlLabel" class="CsControlLabel" text="" />
+						<Label id="ControlDesc" class="CsControlDesc" text="" />
+					</Panel>
+					<Label id="ControlValue" class="CsControlValue" text="0" />
+				</Panel>
+				<Panel class="CsSliderWrap">
+					<Label id="SliderMinLabel" class="CsSliderBound" text="0" />
+					<Slider id="ControlSlider" class="HorizontalSlider CsSlider" direction="horizontal" />
+					<Label id="SliderMaxLabel" class="CsSliderBound" text="100" />
+				</Panel>
+			</Panel>
+		</snippet>
+
+		<snippet name="SnippetControlSelect">
+			<Panel class="CsControlRow">
+				<Panel class="CsControlInfo">
+					<Label id="ControlLabel" class="CsControlLabel" text="" />
+					<Label id="ControlDesc" class="CsControlDesc" text="" />
+				</Panel>
+				<DropDown id="ControlDropDown" class="CsDropDown" />
+			</Panel>
+		</snippet>
+
+		<snippet name="SnippetControlHotkey">
+			<Panel class="CsControlRow">
+				<Panel class="CsControlInfo">
+					<Label id="ControlLabel" class="CsControlLabel" text="" />
+					<Label id="ControlDesc" class="CsControlDesc" text="" />
+				</Panel>
+				<Panel class="CsHotkeyControls">
+					<DropDown id="ControlHotkey" class="CsDropDown CsHotkeyDropDown" />
+					<Button id="ControlHotkeyClear" class="CsIconBtn">
+						<Label class="CsIconBtnLabel" text="X" />
+					</Button>
+				</Panel>
+			</Panel>
+		</snippet>
+
+		<snippet name="SnippetStatusBadge">
+			<Panel class="CsStatusBadge">
+				<Label id="BadgeText" class="CsStatusBadgeText" text="" />
+			</Panel>
+		</snippet>
+	</snippets>
+
+	<Panel class="CsHudRoot" hittest="false">
+		<!-- Compact HUD Launcher & Active Modules Status Bar -->
+		<Panel id="CsTopBar" class="CsTopBar" hittest="false">
+			<Button id="CsMenuToggleBtn" class="CsLauncherBtn" hittest="true">
+				<Label id="CsMenuToggleLabel" class="CsLauncherLabel" text="SUITE [F6]" />
+			</Button>
+			<Panel id="CsStatusBar" class="CsStatusBar" hittest="false" />
+		</Panel>
+
+		<!-- Unified Modular Settings Window -->
+		<Panel id="CsMenuWindow" class="CsMenuWindow CsHidden" hittest="true">
+			<Panel class="CsWindowHeader">
+				<Panel class="CsWindowTitleWrap">
+					<Label class="CsWindowTitle" text="CUSTOM SUITE" />
+					<Label id="CsWindowSubtitle" class="CsWindowSubtitle" text="Workshop Tools Modular Framework" />
+				</Panel>
+				<Panel class="CsHeaderActions">
+					<Label id="CsCompatPill" class="CsCompatPill CsCompatOk" text="COMPAT OK" />
+					<Button id="CsCloseBtn" class="CsCloseBtn">
+						<Label class="CsCloseBtnLabel" text="X" />
+					</Button>
+				</Panel>
+			</Panel>
+
+			<Panel class="CsWindowBody">
+				<!-- Module Navigation Sidebar -->
+				<Panel class="CsSidebar">
+					<Label class="CsSidebarHeader" text="МОДУЛИ" />
+					<Panel id="CsNavList" class="CsNavList" />
+					<Panel class="CsSidebarDivider" />
+					<Button id="CsProfilesTabBtn" class="CsNavTab">
+						<Panel class="CsNavTabAccent" />
+						<Panel class="CsNavTabBody">
+							<Label class="CsNavTabTitle" text="Профили и сохранение" />
+							<Label class="CsNavTabMeta" text="JSON / Локально / Облако" />
+						</Panel>
+					</Button>
+				</Panel>
+
+				<!-- Active Module Content Pane -->
+				<Panel class="CsContentPane">
+					<Panel id="CsModuleView" class="CsModuleView">
+						<Panel class="CsModuleHeader">
+							<Panel class="CsModuleHeaderInfo">
+								<Panel class="CsModuleTitleRow">
+									<Label id="CsModuleTitle" class="CsModuleTitle" text="Загрузка..." />
+									<Label id="CsModuleVersion" class="CsModuleVersion" text="" />
+								</Panel>
+								<Label id="CsModuleDesc" class="CsModuleDesc" text="" />
+							</Panel>
+							<Button id="CsResetModuleBtn" class="CsActionBtn CsActionBtnMuted">
+								<Label class="CsActionBtnLabel" text="Сбросить модуль" />
+							</Button>
+						</Panel>
+
+						<Panel id="CsControlsList" class="CsControlsList" />
+					</Panel>
+
+					<!-- Profiles / Persistence Pane -->
+					<Panel id="CsProfilePanel" class="CsProfilePanel CsHidden">
+						<Panel class="CsModuleHeader">
+							<Panel class="CsModuleHeaderInfo">
+								<Label class="CsModuleTitle" text="Сохранение и профили конфигурации" />
+								<Label id="CsPersistenceModeLabel" class="CsModuleDesc" text="Статус хранилища: синхронизация..." />
+							</Panel>
+						</Panel>
+
+						<Panel class="CsProfileBody">
+							<Panel class="CsProfileBtnRow">
+								<Button id="CsExportBtn" class="CsActionBtn CsActionBtnPrimary">
+									<Label class="CsActionBtnLabel" text="Экспорт JSON" />
+								</Button>
+								<Button id="CsImportBtn" class="CsActionBtn CsActionBtnSuccess">
+									<Label class="CsActionBtnLabel" text="Импорт JSON" />
+								</Button>
+								<Button id="CsCloudSaveBtn" class="CsActionBtn CsActionBtnMuted">
+									<Label class="CsActionBtnLabel" text="Сохранить в облако" />
+								</Button>
+								<Button id="CsResetAllBtn" class="CsActionBtn CsActionBtnDanger">
+									<Label class="CsActionBtnLabel" text="Сбросить всё" />
+								</Button>
+							</Panel>
+
+							<Label class="CsFieldHint" text="JSON-профиль (скопируйте для резервной копии или вставьте и нажмите «Импорт JSON»):" />
+							<TextEntry id="CsProfileTextEntry" class="CsProfileTextEntry" multiline="true" maxchars="16000" placeholder="Нажмите «Экспорт JSON» или вставьте строку конфига..." />
+						</Panel>
+					</Panel>
+				</Panel>
+			</Panel>
+
+			<Panel class="CsWindowFooter">
+				<Label id="CsFooterStats" class="CsFooterText" text="Модулей: 0 | Горячих клавиш: 0" />
+				<Label id="CsFooterHint" class="CsFooterText" text="Настройки применяются и сохраняются автоматически" />
+			</Panel>
+		</Panel>
+
+		<!-- Toast Notifications -->
+		<Panel id="CsToastContainer" class="CsToastContainer" hittest="false" />
+	</Panel>
+</root>

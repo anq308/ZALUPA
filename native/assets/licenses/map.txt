@@ -1,0 +1,10 @@
+Dota 2 terrain image (patch 7.40): Valve Corporation.
+Downloaded from OpenDota on 2026-12-16:
+https://raw.githubusercontent.com/odota/web/master/public/assets/images/dota2/map/detailed_740.jpg
+
+The OpenDota software license does not grant ownership of Valve game artwork.
+This is a patch 7.40 reference terrain, not a claim of current-patch geometry.
+
+Combat metadata: OpenDota dotaconstants heroes.json and items.json, MIT.
+https://github.com/odota/dotaconstants
+See dotaconstants.txt for the MIT license.

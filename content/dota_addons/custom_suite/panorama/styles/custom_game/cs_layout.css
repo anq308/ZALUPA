@@ -1,0 +1,335 @@
+/* content/dota_addons/custom_suite/panorama/styles/custom_game/cs_layout.css */
+/* Window shell, HUD launcher, status badges, sidebar tabs, footer and toasts. */
+
+.CsHudRoot {
+	width: 100%;
+	height: 100%;
+}
+
+.CsHidden {
+	visibility: collapse;
+}
+
+.CsSnippetHost {
+	width: 100%;
+	height: fit-children;
+}
+
+/* Top-left HUD launcher & compact status strip */
+.CsTopBar {
+	horizontal-align: left;
+	vertical-align: top;
+	margin-top: 56px;
+	margin-left: 16px;
+	flow-children: right;
+}
+
+.CsLauncherBtn {
+	background-color: #121722ee;
+	border: 1px solid #3c5478;
+	border-radius: 4px;
+	padding: 6px 12px;
+	box-shadow: #000000aa 0px 2px 8px 0px;
+	transition-property: background-color, border;
+	transition-duration: 0.12s;
+}
+
+.CsLauncherBtn:hover {
+	background-color: #1c2638f5;
+	border: 1px solid #63a4ff;
+}
+
+.CsLauncherBtn:active {
+	background-color: #253652ff;
+}
+
+.CsLauncherLabel {
+	color: #e6eefc;
+	font-size: 13px;
+	font-weight: bold;
+	letter-spacing: 1px;
+}
+
+.CsStatusBar {
+	margin-left: 8px;
+	flow-children: right;
+	vertical-align: center;
+}
+
+.CsStatusBadge {
+	background-color: #0f1520dd;
+	border: 1px solid #2b3c57;
+	border-radius: 3px;
+	padding: 4px 8px;
+	margin-right: 6px;
+}
+
+.CsStatusBadgeText {
+	color: #9bc4ff;
+	font-size: 12px;
+	font-weight: semi-bold;
+}
+
+/* Main Unified Settings Window */
+.CsMenuWindow {
+	horizontal-align: center;
+	vertical-align: center;
+	width: 920px;
+	height: 620px;
+	background-color: #0e131cf2;
+	border: 1px solid #30425e;
+	border-radius: 6px;
+	box-shadow: #000000dd 0px 8px 28px 0px;
+	flow-children: down;
+}
+
+.CsWindowHeader {
+	width: 100%;
+	height: 58px;
+	background-color: #151c2aff;
+	border-bottom: 1px solid #27354d;
+	padding: 0px 18px;
+	flow-children: right;
+}
+
+.CsWindowTitleWrap {
+	vertical-align: center;
+	width: fill-parent-flow(1.0);
+	flow-children: down;
+}
+
+.CsWindowTitle {
+	color: #f0f5ff;
+	font-size: 18px;
+	font-weight: bold;
+	letter-spacing: 2px;
+}
+
+.CsWindowSubtitle {
+	color: #7d92b3;
+	font-size: 12px;
+}
+
+.CsHeaderActions {
+	vertical-align: center;
+	flow-children: right;
+}
+
+.CsCompatPill {
+	padding: 4px 10px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: bold;
+	margin-right: 12px;
+	vertical-align: center;
+}
+
+.CsCompatOk {
+	background-color: #143628ff;
+	border: 1px solid #2e8b64;
+	color: #6df0b5;
+}
+
+.CsCompatWarn {
+	background-color: #3d2f14ff;
+	border: 1px solid #c9942c;
+	color: #ffd778;
+}
+
+.CsCompatErr {
+	background-color: #42171bff;
+	border: 1px solid #c9404b;
+	color: #ff99a1;
+}
+
+.CsCloseBtn {
+	width: 30px;
+	height: 30px;
+	background-color: #1e283bff;
+	border: 1px solid #344766;
+	border-radius: 4px;
+	vertical-align: center;
+}
+
+.CsCloseBtn:hover {
+	background-color: #7d2530ff;
+	border: 1px solid #d94a59;
+}
+
+.CsCloseBtnLabel {
+	horizontal-align: center;
+	vertical-align: center;
+	color: #e6eefc;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+/* Body: Sidebar + Content Pane */
+.CsWindowBody {
+	width: 100%;
+	height: fill-parent-flow(1.0);
+	flow-children: right;
+}
+
+.CsSidebar {
+	width: 245px;
+	height: 100%;
+	background-color: #111722ff;
+	border-right: 1px solid #25334a;
+	padding: 12px 10px;
+	flow-children: down;
+}
+
+.CsSidebarHeader {
+	color: #6b80a3;
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin-left: 8px;
+	margin-bottom: 8px;
+}
+
+.CsNavList {
+	width: 100%;
+	height: fill-parent-flow(1.0);
+	flow-children: down;
+	overflow: squish scroll;
+}
+
+.CsSidebarDivider {
+	width: 100%;
+	height: 1px;
+	background-color: #25334a;
+	margin: 8px 0px;
+}
+
+.CsNavTab {
+	width: 100%;
+	min-height: 46px;
+	background-color: #161e2e88;
+	border: 1px solid #223047;
+	border-radius: 4px;
+	margin-bottom: 6px;
+	flow-children: right;
+	transition-property: background-color, border;
+	transition-duration: 0.1s;
+}
+
+.CsNavTab:hover {
+	background-color: #1e2a40cc;
+	border: 1px solid #3f5c87;
+}
+
+.CsNavTab.CsNavTabActive {
+	background-color: #1d2c47ff;
+	border: 1px solid #5998f5;
+}
+
+.CsNavTabAccent {
+	width: 4px;
+	height: 100%;
+	background-color: #00000000;
+}
+
+.CsNavTab.CsNavTabActive .CsNavTabAccent {
+	background-color: #5998f5;
+}
+
+.CsNavTabBody {
+	width: fill-parent-flow(1.0);
+	padding: 7px 10px;
+	flow-children: down;
+}
+
+.CsNavTabTitle {
+	color: #e4ecfa;
+	font-size: 14px;
+	font-weight: semi-bold;
+}
+
+.CsNavTabMeta {
+	color: #778cad;
+	font-size: 11px;
+}
+
+.CsNavStateDot {
+	width: 8px;
+	height: 8px;
+	border-radius: 4px;
+	background-color: #4b5a73;
+	vertical-align: center;
+	margin-right: 10px;
+}
+
+.CsNavStateDot.CsDotEnabled {
+	background-color: #46d98c;
+}
+
+.CsContentPane {
+	width: fill-parent-flow(1.0);
+	height: 100%;
+	padding: 16px 20px;
+	flow-children: down;
+}
+
+.CsModuleView,
+.CsProfilePanel {
+	width: 100%;
+	height: 100%;
+	flow-children: down;
+}
+
+/* Footer */
+.CsWindowFooter {
+	width: 100%;
+	height: 34px;
+	background-color: #111722ff;
+	border-top: 1px solid #25334a;
+	padding: 0px 18px;
+	flow-children: right;
+}
+
+.CsFooterText {
+	vertical-align: center;
+	color: #6f84a6;
+	font-size: 11px;
+	width: fill-parent-flow(1.0);
+}
+
+/* Toasts */
+.CsToastContainer {
+	horizontal-align: right;
+	vertical-align: top;
+	margin-top: 64px;
+	margin-right: 18px;
+	width: 340px;
+	flow-children: down;
+}
+
+.CsToast {
+	width: 100%;
+	padding: 10px 14px;
+	margin-bottom: 8px;
+	border-radius: 4px;
+	background-color: #141c2bef;
+	border: 1px solid #3c5478;
+	box-shadow: #000000bb 0px 3px 12px 0px;
+}
+
+.CsToastSuccess {
+	border: 1px solid #35ab7a;
+}
+
+.CsToastWarn {
+	border: 1px solid #c9942c;
+}
+
+.CsToastError {
+	border: 1px solid #c9404b;
+}
+
+.CsToastText {
+	color: #edf3ff;
+	font-size: 13px;
+	white-space: normal;
+}
